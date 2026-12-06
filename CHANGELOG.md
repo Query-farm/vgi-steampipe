@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1 (2026-12-06)
+
+- Dependency updates:
+  - Bump the actions group with 3 updates (#7)
+  - Bump the go group with 7 updates (#8)
+
 ## 0.1.3 (2026-11-17)
 
 - Releases also publish the test fixture plugin (`steampipe-plugin-fixture-<os>_<arch>`), so catalog harvests can run the executable examples the way CI does.
