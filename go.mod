@@ -10,11 +10,11 @@ require (
 	github.com/apache/arrow-go/v18 v18.9.0
 	github.com/hashicorp/go-hclog v1.6.3
 	github.com/hashicorp/go-plugin v1.8.0
-	github.com/hashicorp/hcl/v2 v2.25.0
+	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/turbot/steampipe-plugin-sdk/v5 v5.14.1
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
-	modernc.org/sqlite v1.61.1
+	modernc.org/sqlite v1.64.0
 )
 
 require (
@@ -61,12 +61,12 @@ require (
 	golang.org/x/text v0.43.0 // indirect
 	golang.org/x/time v0.15.0 // indirect
 	golang.org/x/tools v0.52.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20260817212433-ac3dfec99bb1 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20260921155816-b14227669459 // indirect
 	haybarn-extensions.query.farm/go/libhaybarn/darwin-arm64 v0.20001.0-rc.3 // indirect
 	haybarn-extensions.query.farm/go/libhaybarn/linux-amd64 v0.20001.0-rc.3 // indirect
 	haybarn-extensions.query.farm/go/libhaybarn/linux-arm64 v0.20001.0-rc.3 // indirect
 	haybarn-extensions.query.farm/go/libhaybarn/windows-amd64 v0.20001.0-rc.3 // indirect
-	modernc.org/libc v1.79.0 // indirect
+	modernc.org/libc v1.80.1 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.12.1 // indirect
 )
